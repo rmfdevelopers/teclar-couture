@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-primary: #0A0A0A;
+    --color-secondary: #D4AF37;
+    --color-accent: #F5F5F5;
+  }
+}
+
+@layer utilities {
+  .animate-clipReveal {
+    animation: clipReveal 0.8s ease-out forwards;
+  }
+
+  @keyframes clipReveal {
+    from {
+      clip-path: circle(0% at 50% 50%);
+    }
+    to {
+      clip-path: circle(100% at 50% 50%);
+    }
+  }
+}
